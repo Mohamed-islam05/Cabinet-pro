@@ -11,7 +11,7 @@ export default clerkMiddleware(async (auth, req) => {
   const { userId, sessionClaims } = await auth();
   const url = new URL(req.url);
 
-  const role =
+  const role = 
     userId && sessionClaims?.metadata?.role
       ? sessionClaims.metadata.role
       : userId
